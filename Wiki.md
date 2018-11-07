@@ -1,7 +1,6 @@
 # Welcome to the Flappy Bird wiki!
 
 ## Table of Contents
-
 -   [Global variables][45]
     -   [configurations][1]
     -   [assets][2]
@@ -29,21 +28,15 @@
     -   [create][23]
     -   [update][24]
     -   [hitBird][25]
-        -   [Parameters][26]
     -   [updateScore][27]
-        -   [Parameters][28]
     -   [makePipes][29]
-        -   [Parameters][30]
     -   [moveBird][31]
     -   [getRandomBird][32]
     -   [getAnimationBird][33]
-        -   [Parameters][34]
     -   [updateScoreboard][35]
     -   [restartGame][36]
     -   [prepareGame][37]
-        -   [Parameters][38]
     -   [startGame][39]
-        -   [Parameters][40]
 
 ## Global variables
 
@@ -189,7 +182,7 @@ Bird collision event.
 
 #### Parameters
 
--   `player`  Game object that collided, in this case the bird.
+-   `player` **[object][41]** Game object that collided, in this case the bird.
 
 ### updateScore
 
@@ -197,8 +190,8 @@ Update the scoreboard.
 
 #### Parameters
 
--   `_`  Game object that overlapped, in this case the bird (ignored).
--   `gap`  Game object that was overlapped, in this case the gap.
+-   `_` **[object][41]** Game object that overlapped, in this case the bird (ignored).
+-   `gap` **[object][41]** Game object that was overlapped, in this case the gap.
 
 ### makePipes
 
@@ -206,7 +199,7 @@ Create pipes and gap in the game.
 
 #### Parameters
 
--   `scene`  Game scene.
+-   `scene` **[object][41]** Game scene.
 
 ### moveBird
 
@@ -216,7 +209,8 @@ Move the bird in the screen.
 
 Get a random bird color.
 
-Returns **[string][43]** Bird color asset.
+#### Returns
+-   **[string][43]** Bird color asset.
 
 ### getAnimationBird
 
@@ -224,9 +218,10 @@ Get the animation name from the bird.
 
 #### Parameters
 
--   `birdColor`  Game bird color asset.
+-   `birdColor` **[string][43]** Game bird color asset.
 
-Returns **[object][41]** Bird animation asset.
+#### Returns
+-   **[object][41]** Bird animation asset.
 
 ### updateScoreboard
 
@@ -243,7 +238,7 @@ Restart all variable and configurations, show main and recreate the bird.
 
 #### Parameters
 
--   `scene`  Game scene.
+-   `scene` **[object][41]** Game scene.
 
 ### startGame
 
@@ -251,7 +246,7 @@ Start the game, create pipes and hide the main menu.
 
 #### Parameters
 
--   `scene`  Game scene.
+-   `scene` **[object][41]** Game scene.
 
 [1]: #configurations
 
@@ -303,15 +298,9 @@ Start the game, create pipes and hide the main menu.
 
 [25]: #hitbird
 
-[26]: #parameters
-
 [27]: #updatescore
 
-[28]: #parameters-1
-
 [29]: #makepipes
-
-[30]: #parameters-2
 
 [31]: #movebird
 
@@ -319,19 +308,13 @@ Start the game, create pipes and hide the main menu.
 
 [33]: #getanimationbird
 
-[34]: #parameters-3
-
 [35]: #updatescoreboard
 
 [36]: #restartgame
 
 [37]: #preparegame
 
-[38]: #parameters-4
-
 [39]: #startgame
-
-[40]: #parameters-5
 
 [41]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object
 
